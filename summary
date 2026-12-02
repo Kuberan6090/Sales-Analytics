@@ -1,0 +1,24 @@
+Title :   Sales Analytics & Data Analysis – Flask Project
+----------------Project Summary:------------------------
+
+This is a web-based Sales Analytics and Data Analysis application developed using Python Flask, Pandas, NumPy, and MySQL. Users can upload Excel or CSV datasets, validate and preview the data, perform preprocessing and data-cleaning operations, and explore datasets through Exploratory Data Analysis (EDA).
+
+----------------Technologies Used :--------------------------
+
+- Frontend: HTML, CSS, Bootstrap, JavaScript
+- Backend: Python, Flask
+- Data Analysis: Pandas, NumPy
+- Database: MySQL, SQLAlchemy
+- Data Visualization: Matplotlib, Seaborn, Plotly
+
+
+---------------Main Modules :----------------------------------
+
+1. Dataset Upload: Upload Excel (.xlsx, .xls) and CSV files.
+2. Data Validation: Check column names, missing values, duplicate columns, and data structure.
+3. Dataset Preview: View uploaded dataset records and details.
+4. Data Preprocessing: Clean column names, remove unwanted characters, spaces, and duplicate columns.
+5. Data Processing: Handle missing values, outliers, skewness, and duplicate records.
+6. EDA: Perform univariate, multivariate, correlation, trend, and visualization analysis.
+7. Pandas Operations: Perform data loading, filtering, transformation, grouping, and statistical analysis.
+8. MySQL Integration: Store uploaded datasets and updated records in MySQL.
