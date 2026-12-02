@@ -11,3 +11,4 @@ SQLAlchemy
 PyMySQL
 python-dotenv
 reportlab
+gunicorn
